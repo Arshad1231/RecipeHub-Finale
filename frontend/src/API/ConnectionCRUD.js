@@ -1,8 +1,9 @@
 
+const BASE_URL = import.meta.env.VITE_API_URL
 export const tester = async () => {
     try {
         const response = await fetch(
-            'http://localhost:5000/api/test/setup',
+            `${BASE_URL}/api/test/setup`,
             {
                 method: 'GET',
                 headers: {
@@ -24,3 +25,4 @@ export const tester = async () => {
         throw error;
     }
 };
+
